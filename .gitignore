@@ -1,7 +1,2 @@
 __pycache__/
 *.pyc
-
-models/mobile_sam.pt
-models/yolov8s_960_swarnim_baseline.pt
-pranaya_classifier/real_model.pkl
-pranaya_classifier/synthetic_model.pkl
