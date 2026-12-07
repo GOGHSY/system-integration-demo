@@ -1,0 +1,60 @@
+{
+  "n_labeled": 102,
+  "n_skipped": 0,
+  "results": {
+    "Real-Trained": {
+      "original": {
+        "correct": 41,
+        "total": 102
+      },
+      "color_shift": {
+        "correct": 38,
+        "total": 102
+      },
+      "texture_noise": {
+        "correct": 39,
+        "total": 102
+      },
+      "background_swap": {
+        "correct": 36,
+        "total": 102
+      }
+    },
+    "Synthetic-Trained": {
+      "original": {
+        "correct": 51,
+        "total": 102
+      },
+      "color_shift": {
+        "correct": 49,
+        "total": 102
+      },
+      "texture_noise": {
+        "correct": 51,
+        "total": 102
+      },
+      "background_swap": {
+        "correct": 54,
+        "total": 102
+      }
+    }
+  },
+  "summary": {
+    "original": {
+      "Real-Trained": 0.4019607843137255,
+      "Synthetic-Trained": 0.5
+    },
+    "color_shift": {
+      "Real-Trained": 0.37254901960784315,
+      "Synthetic-Trained": 0.4803921568627451
+    },
+    "texture_noise": {
+      "Real-Trained": 0.38235294117647056,
+      "Synthetic-Trained": 0.5
+    },
+    "background_swap": {
+      "Real-Trained": 0.35294117647058826,
+      "Synthetic-Trained": 0.5294117647058824
+    }
+  }
+}

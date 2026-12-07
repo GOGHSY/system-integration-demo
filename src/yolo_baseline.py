@@ -15,7 +15,7 @@ _yolo_model = None
 def run_yolo_baseline(image: np.ndarray, conf_threshold: float = 0.25) -> np.ndarray:
     global _yolo_model
     if not os.path.exists(YOLO_WEIGHTS):
-        raise FileNotFoundError(f"ERROR: YOLO baseline checkpoint not found.\nExpected path: {YOLO_WEIGHTS}")
+        raise FileNotFoundError(f"YOLO baseline checkpoint not found at {YOLO_WEIGHTS}")
     if _yolo_model is None:
         from ultralytics import YOLO
 

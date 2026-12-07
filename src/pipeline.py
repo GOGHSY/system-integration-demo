@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import os
-from typing import Optional
 
 import cv2
 import numpy as np
@@ -27,9 +26,8 @@ def generate_proposals(
     global _sam_model
     if not os.path.exists(MOBILE_SAM_WEIGHTS):
         raise FileNotFoundError(
-            f"ERROR: MobileSAM checkpoint not found.\nExpected path: {MOBILE_SAM_WEIGHTS}\n"
-            "It auto-downloads on first run with network access "
-            "(ultralytics SAM(\"mobile_sam.pt\")); or place the file there manually."
+            f"mobile_sam.pt not found at {MOBILE_SAM_WEIGHTS} "
+            "(auto-downloads on first run with network access, or drop it in manually)"
         )
     if _sam_model is None:
         from ultralytics import SAM
@@ -91,7 +89,7 @@ def expand_bbox(bbox: list[float], image_width: int, image_height: int, padding_
 
 def run_pipeline(
     image: np.ndarray,
-    classifier: Optional[GeometryClassifier] = None,
+    classifier: GeometryClassifier | None = None,
     padding_ratio: float = 0.15,
 ) -> dict:
     classifier = classifier or build_geometry_classifier()

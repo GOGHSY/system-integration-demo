@@ -3,11 +3,10 @@
 Standalone integration project: raw image -> class-agnostic proposals ->
 depth -> geometry classification -> visualization/Gradio demo.
 
-**This is a separate project from the sibling `task_week_4.ipynb` /
-`claude.md` notebook one directory up** (different scope, different brief,
-different tech stack: MobileSAM + Depth Anything V2 here vs. Grounding
-DINO + SAM 2 + RANSAC there). It lives in its own folder so the two don't
-get tangled.
+**This is a separate project from the sibling `task_week_4.ipynb` notebook
+one directory up** (different scope, different brief, different tech stack:
+MobileSAM + Depth Anything V2 here vs. Grounding DINO + SAM 2 + RANSAC
+there). It lives in its own folder so the two don't get tangled.
 
 Started from an empty folder -- there was no existing `src/pipeline.py`,
 `app.py`, Detectron2/MobileSAM integration, or geometry classifier code to

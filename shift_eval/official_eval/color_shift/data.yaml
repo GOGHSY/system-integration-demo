@@ -1,0 +1,5 @@
+path: D:\archive\experiments\texture_robustness\official_eval\color_shift
+train: images/val
+val: images/val
+names:
+  0: item

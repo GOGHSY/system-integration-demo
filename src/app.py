@@ -81,13 +81,8 @@ demo = gr.Interface(
         gr.Textbox(label="Per-object predictions"),
     ],
     title="Class-Agnostic Geometric Detection",
-    description=(
-        "MobileSAM proposals -> Depth Anything V2 -> geometry classifier, shown "
-        "side-by-side with Swarnim's frozen YOLOv8s baseline (box-only, no "
-        "geometry) for comparison. First run of Real/Synthetic classifier loads "
-        "DINOv2 + the checkpoint (~15-30s); cached after that. See README section 6."
-    ),
+    flagging_mode="never",
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(share=True)

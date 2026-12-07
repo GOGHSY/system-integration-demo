@@ -59,7 +59,7 @@ def build_geometry_classifier(model_path: str | None = None) -> GeometryClassifi
         return PranayaClassifier(mode=model_path)
 
     if not os.path.exists(model_path):
-        raise FileNotFoundError(f"ERROR: Geometry classifier checkpoint not found.\nExpected path: {model_path}")
+        raise FileNotFoundError(f"geometry classifier checkpoint not found at {model_path}")
 
     mode = "synthetic" if "synthetic" in os.path.basename(model_path).lower() else "real"
     return PranayaClassifier(mode=mode)
